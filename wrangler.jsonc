@@ -1,4 +1,5 @@
 {
+	"$schema": "./node_modules/wrangler/config-schema.json",
 	"name": "lets-ski",
 	"compatibility_date": "2026-12-01",
 	"assets": {
