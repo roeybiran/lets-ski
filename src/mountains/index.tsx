@@ -6,6 +6,10 @@ import calculateResortGeometries from './calculateResortGeometries';
 import mountains from './mountains';
 import prepareResortsForRender from './calculateResortRanking';
 
+// Friendly errors are a development aid: they parse the (minified) sketch
+// source and fetch translation files at runtime.
+p5.disableFriendlyErrors = true;
+
 // https://github.com/atorov/react-p5js-flocking-boids-demo/blob/master/src/components/P5Wrapper/index.jsx
 
 const makeScene = (

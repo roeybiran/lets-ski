@@ -3,6 +3,10 @@ import p5 from 'p5';
 import { useEffect, useRef } from 'react';
 import snowflakes from './snowflakes';
 
+// Friendly errors are a development aid: they parse the (minified) sketch
+// source and fetch translation files at runtime.
+p5.disableFriendlyErrors = true;
+
 export default function Snowflakes() {
 	const rootRef = useRef<HTMLDivElement | null>(null);
 	useEffect(() => {
