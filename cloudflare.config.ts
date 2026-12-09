@@ -1,7 +1,7 @@
 import { defineConfig } from "cf/config";
 
-// Assets-only Worker: `next build` writes the static site to ./out, and
-// `cf deploy ./out` uploads it with these settings.
+// Assets-only Worker: `cf build` and `cf deploy` run `next build` and upload its static
+// output with these settings.
 export default defineConfig({
 	worker: {
 		name: "lets-ski",

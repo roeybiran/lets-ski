@@ -7,7 +7,7 @@
 		"build": "next build",
 		"start": "next start",
 		"lint": "eslint .",
-		"deploy": "npm run build && cf deploy ./out"
+		"deploy": "cf deploy"
 	},
 	"dependencies": {
 		"next": "^16.5.0",
