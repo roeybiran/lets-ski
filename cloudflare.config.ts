@@ -1,7 +1,7 @@
 import { defineConfig } from "cf/config";
 
-// Assets-only Worker: `cf build` and `cf deploy` run `next build` and upload its static
-// output with these settings.
+// Assets-only Worker. `npm run deploy` runs `next build`, then `cf deploy ./out` uploads
+// its static output with these settings. Plain `cf deploy` can't find that output.
 export default defineConfig({
 	worker: {
 		name: "lets-ski",
